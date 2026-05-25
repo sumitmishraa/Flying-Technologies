@@ -1,7 +1,7 @@
 const company = {
-  name: "FLYING TECHNOLOGIES PVT LTD",
+  name: "FLYING TECHNOLOGIES CO LTD",
   registration: "0105569042180",
-  email: "flyingtechnologies2026@gmail.com",
+  email: "info@flyingtechnologiess.com",
   phone: "+66 811304710",
   address: "NO 140 ONE PACIFIC PLACE BUILDING SUITE NO 1705 17TH FLOOR SUKHUMVIT ROAD KHLONG TOEI SUB DISTRICT BANGKOK THAILAND"
 };
@@ -55,7 +55,7 @@ const serviceDetails = {
   "data-analytics": {
     eyebrow: "Data analytics",
     title: "Turn scattered data into measurable decisions.",
-    intro: "Flying Technologies helps organizations collect, clean, connect, and visualize business data so leaders can act with confidence.",
+    intro: "FLYING TECHNOLOGIES CO LTD helps organizations collect, clean, connect, and visualize business data so leaders can act with confidence.",
     image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1800&q=80",
     proof: ["BI dashboards", "ETL pipelines", "Predictive models", "KPI strategy"],
     problems: [
@@ -129,7 +129,7 @@ const serviceDetails = {
   "cloud-solutions": {
     eyebrow: "Cloud solutions",
     title: "Cloud infrastructure built for performance, security, and cost control.",
-    intro: "Flying Technologies helps plan, migrate, and manage cloud systems that fit the workload instead of forcing a generic architecture.",
+    intro: "FLYING TECHNOLOGIES CO LTD helps plan, migrate, and manage cloud systems that fit the workload instead of forcing a generic architecture.",
     image: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1800&q=80",
     proof: ["Migration", "Architecture", "Hybrid cloud", "Cost optimization"],
     problems: [
@@ -235,8 +235,8 @@ function header() {
   return `
     <header class="site-header">
       <div class="nav-shell">
-        <a class="brand" href="${homeHref("index.html")}" aria-label="Flying Technologies home">
-          <img class="brand-logo" src="${assetHref("flying-technologies-logo.png")}" alt="Flying Technologies">
+        <a class="brand" href="${homeHref("index.html")}" aria-label="FLYING TECHNOLOGIES CO LTD home">
+          <img class="brand-logo" src="${assetHref("flying-technologies-logo.png")}" alt="FLYING TECHNOLOGIES CO LTD">
         </a>
         <nav class="nav-links" aria-label="Primary navigation">
           <a class="nav-link" href="${homeHref("index.html")}">Home</a>
@@ -371,7 +371,7 @@ function renderHome() {
     ${hero({
       eyebrow: "Bangkok IT solutions partner",
       title: "Technology Infrastructure Built for Modern Businesses",
-      lead: "Flying Technologies delivers secure, scalable IT solutions across data analytics, cloud, DevOps, cyber security, consulting, and managed technology services.",
+      lead: "FLYING TECHNOLOGIES CO LTD delivers secure, scalable IT solutions across data analytics, cloud, DevOps, cyber security, consulting, and managed technology services.",
       image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1800&q=80",
       points: [
         "Technology strategy, implementation, and operations under one accountable partner.",
@@ -389,7 +389,7 @@ function renderHome() {
         <div class="feature-panel reveal">
           <div class="eyebrow" style="color:var(--cyan)">What we build</div>
           <h2>From technical uncertainty to a controlled operating model.</h2>
-          <p>Many companies know their systems need improvement, but the path is unclear. Flying Technologies helps define the right sequence: stabilize the foundations, modernize the architecture, automate repetitive work, secure the environment, and make business data easier to use.</p>
+          <p>Many companies know their systems need improvement, but the path is unclear. FLYING TECHNOLOGIES CO LTD helps define the right sequence: stabilize the foundations, modernize the architecture, automate repetitive work, secure the environment, and make business data easier to use.</p>
           <p>That means every recommendation is tied to a practical result: fewer disruptions, clearer reporting, faster delivery, improved security, or lower infrastructure waste.</p>
         </div>
         <div class="capability-map reveal">
@@ -427,7 +427,7 @@ function renderHome() {
     <section class="section soft">
       <div class="section-inner">
         <div class="section-heading reveal">
-          <h2>How Flying Technologies works.</h2>
+          <h2>How FLYING TECHNOLOGIES CO LTD works.</h2>
           <p>A simple delivery model that keeps every technical decision connected to business outcomes.</p>
         </div>
         <div class="grid four process">
@@ -441,7 +441,7 @@ function renderHome() {
       <div class="section-inner">
         <div class="section-heading reveal">
           <h2>A professional partner for the full technology lifecycle.</h2>
-          <p>From first assessment to ongoing optimization, Flying Technologies supports both strategic planning and hands-on technical delivery.</p>
+          <p>From first assessment to ongoing optimization, FLYING TECHNOLOGIES CO LTD supports both strategic planning and hands-on technical delivery.</p>
         </div>
         <div class="metric-grid reveal">
           <div class="metric"><strong>6</strong><span>Core service areas across modern IT operations</span></div>
@@ -476,7 +476,7 @@ function renderHome() {
             <p>Start with a focused conversation. We will help identify the right path before recommending tools or platforms.</p>
           </div>
           <div class="cta-actions">
-            <a class="button" href="${homeHref("contact.html")}">${icon("send", 18)} Contact Flying Technologies</a>
+            <a class="button" href="${homeHref("contact.html")}">${icon("send", 18)} Contact FLYING TECHNOLOGIES CO LTD</a>
           </div>
         </div>
       </div>
@@ -511,10 +511,10 @@ function renderServices() {
       <div class="section-inner">
         <div class="section-heading reveal">
           <h2>Integrated delivery reduces hidden technology drag.</h2>
-          <p>Fragmented vendors often solve isolated symptoms. Flying Technologies connects strategy, implementation, and operation.</p>
+          <p>Fragmented vendors often solve isolated symptoms. FLYING TECHNOLOGIES CO LTD connects strategy, implementation, and operation.</p>
         </div>
         <div class="comparison reveal">
-          <div class="comparison-row"><div><strong>Fragmented vendors</strong><p>Separate tools, handoffs, and accountability gaps.</p></div><div><strong>Flying Technologies</strong><p>Unified assessment, architecture, delivery, and optimization.</p></div></div>
+          <div class="comparison-row"><div><strong>Fragmented vendors</strong><p>Separate tools, handoffs, and accountability gaps.</p></div><div><strong>FLYING TECHNOLOGIES CO LTD</strong><p>Unified assessment, architecture, delivery, and optimization.</p></div></div>
           <div class="comparison-row"><div><strong>Reactive support</strong><p>Issues are fixed after they affect users.</p></div><div><strong>Structured operations</strong><p>Monitoring, documentation, and maintenance are planned.</p></div></div>
           <div class="comparison-row"><div><strong>Security added late</strong><p>Controls are patched into systems after launch.</p></div><div><strong>Security-aware delivery</strong><p>Protection is considered throughout the design and build process.</p></div></div>
         </div>
@@ -584,7 +584,7 @@ function renderServiceDetail() {
         <div class="cta-band reveal">
           <div>
             <div class="eyebrow" style="color:var(--cyan)">Focused consultation</div>
-            <h2>Discuss this service with Flying Technologies.</h2>
+            <h2>Discuss this service with FLYING TECHNOLOGIES CO LTD.</h2>
             <p>Share your current challenge and we will help map the practical next step.</p>
           </div>
           <div class="cta-actions">
@@ -599,9 +599,9 @@ function renderServiceDetail() {
 function renderAbout() {
   renderShell(`
     ${hero({
-      eyebrow: "About Flying Technologies",
+      eyebrow: "About FLYING TECHNOLOGIES CO LTD",
       title: "Built to Help Businesses Move Smarter Through Technology.",
-      lead: "Flying Technologies is a Bangkok-based IT solutions company focused on practical, scalable, and secure technology delivery.",
+      lead: "FLYING TECHNOLOGIES CO LTD is a Bangkok-based IT solutions company focused on practical, scalable, and secure technology delivery.",
       image: "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1800&q=80",
       short: true,
       points: [
@@ -615,7 +615,7 @@ function renderAbout() {
         <div class="reveal">
           <div class="eyebrow" style="color:var(--cyan)">Company story</div>
           <h2>Technology should make the business clearer, faster, and more resilient.</h2>
-          <p>Flying Technologies works with organizations that need dependable IT foundations and practical guidance across analytics, infrastructure, cloud platforms, DevOps, and cyber security.</p>
+          <p>FLYING TECHNOLOGIES CO LTD works with organizations that need dependable IT foundations and practical guidance across analytics, infrastructure, cloud platforms, DevOps, and cyber security.</p>
           <p>Our approach is direct: understand the business, assess the current systems, design a useful roadmap, and execute with discipline.</p>
         </div>
         <div class="image-frame reveal">
@@ -655,7 +655,7 @@ function renderWhyUs() {
   renderShell(`
     ${hero({
       eyebrow: "Why us",
-      title: "Why Businesses Choose Flying Technologies.",
+      title: "Why Businesses Choose FLYING TECHNOLOGIES CO LTD.",
       lead: "We connect strategy, implementation, operations, and security so technology decisions create measurable business value.",
       image: "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1800&q=80",
       short: true,
